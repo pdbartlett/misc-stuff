@@ -1,0 +1,21 @@
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Jupyter / Jupytext (track paired .md / .py, ignore checkpoints & raw notebooks)
+.ipynb_checkpoints/
+*.ipynb
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*~
+.*.swp
+
+# Also ignore "temp" (for truly temporary files) and "experiments" (for not-yet-projects)
+experiments/
+temp/
+

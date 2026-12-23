@@ -1,0 +1,18 @@
+set shell := ["bash", "-euo", "pipefail", "-c"]
+
+kernel_name := "scratchlab"
+kernel_display := "Scratch Lab (nu / uv)"
+
+# Sync the base environment and register the Jupyter kernelspec.
+kernel-setup:
+    nu-jupyter-kernel register
+    uv sync
+    uv run --no-sync python -m ipykernel install \
+        --user \
+        --name "{{kernel_name}}" \
+        --display-name "{{kernel_display}}"
+
+# Launch JupyterLab in the repo's uv environment.
+lab *args:
+    cd "{{justfile_directory()}}" && uv run --no-sync jupyter lab {{args}}
+

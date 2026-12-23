@@ -1,0 +1,6 @@
+# Omit `formats` here if you pair notebooks explicitly per file (avoids 3-way bloat).
+# Otherwise, set a single 2-way pair like:
+# formats = "ipynb,md:markdown"
+
+notebook_metadata_filter = "-kernelspec,-jupytext.text_representation.jupytext_version"
+cell_metadata_filter = "-all"
