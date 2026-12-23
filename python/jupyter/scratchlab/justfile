@@ -1,7 +1,7 @@
 set shell := ["bash", "-euo", "pipefail", "-c"]
 
 kernel_name := "scratchlab"
-kernel_display := "Scratch Lab (nu / uv)"
+kernel_display := "Scratch Lab (uv-managed)"
 
 # Sync the base environment and register the Jupyter kernelspec.
 kernel-setup:
