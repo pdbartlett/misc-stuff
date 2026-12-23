@@ -19,3 +19,4 @@ uv tool upgrade --all
 
 agy update
 bun upgrade
+opencode upgrade
